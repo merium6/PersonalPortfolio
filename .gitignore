@@ -1,7 +1,6 @@
 # OS / editor
 .DS_Store
 Thumbs.db
-.vscode/
 
 # dependencies & build (portfolio app)
 portfolio/node_modules/
@@ -29,3 +28,5 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+config.bat
+node_modules
